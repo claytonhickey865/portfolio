@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ME Resources — Clayton Hickey</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar">
+    <a href="index.html" class="navbar-logo">Clayton<span>.</span>Hickey</a>
+    <div class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="navbar-links">
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#cad">CAD Tool</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="resources.html" class="nav-resources active">Resources</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <div class="resources-hero">
+    <p class="section-label">Reference Library</p>
+    <h1 class="section-title">ME Resources</h1>
+    <p style="color:var(--text-muted); max-width:560px; line-height:1.7; margin-top:0.5rem; padding-bottom:2rem;">
+      A curated collection of mechanical engineering references, tools, and textbooks.
+      Organized by discipline — use the search or sidebar to navigate.
+    </p>
+  </div>
+
+  <!-- ── Layout ── -->
+  <div class="resources-layout">
+
+    <!-- Sidebar -->
+    <aside class="resources-sidebar">
+      <p class="resources-sidebar-title">Disciplines</p>
+      <nav class="sidebar-nav">
+        <a href="#statics"       class="active">Statics &amp; Dynamics</a>
+        <a href="#materials">Materials Science</a>
+        <a href="#thermo">Thermodynamics &amp; Fluids</a>
+        <a href="#machine">Machine Design</a>
+        <a href="#fea">FEA &amp; Simulation</a>
+        <a href="#cad-res">CAD &amp; Standards</a>
+        <a href="#calculators">Calculators &amp; Tools</a>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main>
+
+      <!-- Search -->
+      <div class="resources-search">
+        <input
+          type="text"
+          class="search-input"
+          id="resource-search"
+          placeholder="Search resources..."
+        />
+      </div>
+
+      <!-- ── Statics & Dynamics ── -->
+      <div class="resource-category" id="statics">
+        <h2 class="resource-category-title">
+          Statics &amp; Dynamics
+          <span>6 resources</span>
+        </h2>
+        <div class="resource-list">
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Engineering Mechanics: Statics — Hibbeler</p>
+              <p class="resource-item-desc">The standard undergraduate statics textbook. Free body diagrams, equilibrium, trusses.</p>
+            </div>
+            <a href="#" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Engineering Mechanics: Dynamics — Hibbeler</p>
+              <p class="resource-item-desc">Kinematics, kinetics, work-energy, impulse-momentum methods.</p>
+            </div>
+            <a href="#" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">MIT OpenCourseWare — 2.001 Mechanics</p>
+              <p class="resource-item-desc">Full lecture notes, problem sets, and exams from MIT's statics and mechanics course.</p>
+            </div>
+            <a href="https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">SkyCiv Structural Analysis</p>
+              <p class="resource-item-desc">Free online truss, beam, and frame calculators with visual output.</p>
+            </div>
+            <a href="https://skyciv.com/free-structural-design-software/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">The Efficient Engineer — Statics Series</p>
+              <p class="resource-item-desc">YouTube series with clear visual explanations of statics fundamentals.</p>
+            </div>
+            <a href="https://www.youtube.com/@TheEfficientEngineer" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Beam Guru — Beam Calculator</p>
+              <p class="resource-item-desc">Online beam bending moment, shear force, and deflection calculator.</p>
+            </div>
+            <a href="https://beamguru.com/online/beam-calculator/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Materials Science ── -->
+      <div class="resource-category" id="materials">
+        <h2 class="resource-category-title">
+          Materials Science
+          <span>5 resources</span>
+        </h2>
+        <div class="resource-list">
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Callister's Materials Science &amp; Engineering</p>
+              <p class="resource-item-desc">Standard reference for crystal structure, mechanical properties, phase diagrams, and failure.</p>
+            </div>
+            <a href="#" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">MatWeb Material Property Data</p>
+              <p class="resource-item-desc">Searchable database of material properties for metals, plastics, ceramics, and composites.</p>
+            </div>
+            <a href="https://www.matweb.com/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">ASM Handbook Online</p>
+              <p class="resource-item-desc">Comprehensive engineering materials reference from ASM International.</p>
+            </div>
+            <a href="https://www.asminternational.org/knowledge-resources/asm-handbooks" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">MIT OpenCourseWare — 3.091 Materials</p>
+              <p class="resource-item-desc">Full lecture notes for MIT's introduction to solid-state chemistry and materials.</p>
+            </div>
+            <a href="https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Granta EduPack Material Selector</p>
+              <p class="resource-item-desc">Material selection tool widely used in engineering education and industry.</p>
+            </div>
+            <a href="https://www.ansys.com/products/materials/granta-edupack" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Thermodynamics & Fluids ── -->
+      <div class="resource-category" id="thermo">
+        <h2 class="resource-category-title">
+          Thermodynamics &amp; Fluids
+          <span>5 resources</span>
+        </h2>
+        <div class="resource-list">
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Fundamentals of Engineering Thermodynamics — Moran &amp; Shapiro</p>
+              <p class="resource-item-desc">Widely used thermo textbook covering laws, cycles, mixtures, and combustion.</p>
+            </div>
+            <a href="#" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Munson's Fluid Mechanics</p>
+              <p class="resource-item-desc">Standard fluid mechanics text covering Bernoulli, pipe flow, boundary layers, and more.</p>
+            </div>
+            <a href="#" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Engineering Toolbox — Thermodynamic Properties</p>
+              <p class="resource-item-desc">Quick-reference tables for steam, air, refrigerants, and common fluids.</p>
+            </div>
+            <a href="https://www.engineeringtoolbox.com/thermodynamics-t_31.html" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">NIST WebBook — Fluid Properties</p>
+              <p class="resource-item-desc">Authoritative thermophysical properties for hundreds of substances.</p>
+            </div>
+            <a href="https://webbook.nist.gov/chemistry/fluid/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">MIT OCW — 2.006 Thermal-Fluids Engineering</p>
+              <p class="resource-item-desc">Combined thermal and fluid systems course from MIT with full notes and problem sets.</p>
+            </div>
+            <a href="https://ocw.mit.edu/courses/2-006-thermal-fluids-engineering-ii-spring-2008/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Machine Design ── -->
+      <div class="resource-category" id="machine">
+        <h2 class="resource-category-title">
+          Machine Design
+          <span>5 resources</span>
+        </h2>
+        <div class="resource-list">
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Shigley's Mechanical Engineering Design</p>
+              <p class="resource-item-desc">The definitive machine design reference — fatigue, shafts, bearings, gears, fasteners.</p>
+            </div>
+            <a href="#" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Machinery's Handbook</p>
+              <p class="resource-item-desc">The machinist's bible. Standards, formulas, and tables for precision manufacturing.</p>
+            </div>
+            <a href="#" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Bearing Selection — SKF</p>
+              <p class="resource-item-desc">SKF's online bearing selector and load/life calculation tool.</p>
+            </div>
+            <a href="https://www.skf.com/group/products/rolling-bearings" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Bolt Depot — Fastener Reference</p>
+              <p class="resource-item-desc">Torque specs, thread standards, grade comparisons for bolts and fasteners.</p>
+            </div>
+            <a href="https://www.boltdepot.com/fastener-information/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Gear Technical Reference — KHK Gears</p>
+              <p class="resource-item-desc">Free gear design reference covering geometry, tooth loads, and gear types.</p>
+            </div>
+            <a href="https://khkgears.net/new/gear_knowledge/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── FEA & Simulation ── -->
+      <div class="resource-category" id="fea">
+        <h2 class="resource-category-title">
+          FEA &amp; Simulation
+          <span>4 resources</span>
+        </h2>
+        <div class="resource-list">
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">SimScale — Free FEA in Browser</p>
+              <p class="resource-item-desc">Cloud-based FEA, CFD, and thermal simulation with a free community plan.</p>
+            </div>
+            <a href="https://www.simscale.com/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">ANSYS Student Edition</p>
+              <p class="resource-item-desc">Free ANSYS license for students — structural, thermal, and fluids simulation.</p>
+            </div>
+            <a href="https://www.ansys.com/academic/students" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Introduction to FEA — A First Course in FEM (Fish &amp; Belytschko)</p>
+              <p class="resource-item-desc">Accessible introduction to finite element theory with worked examples.</p>
+            </div>
+            <a href="#" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">CalculiX — Open Source FEA</p>
+              <p class="resource-item-desc">Free, open-source finite element solver compatible with ABAQUS input format.</p>
+            </div>
+            <a href="http://www.calculix.de/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── CAD & Standards ── -->
+      <div class="resource-category" id="cad-res">
+        <h2 class="resource-category-title">
+          CAD &amp; Standards
+          <span>4 resources</span>
+        </h2>
+        <div class="resource-list">
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">GD&T Basics</p>
+              <p class="resource-item-desc">Clear explanations of geometric dimensioning and tolerancing symbols and rules.</p>
+            </div>
+            <a href="https://www.gdandtbasics.com/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">SolidWorks Tutorials — Official Docs</p>
+              <p class="resource-item-desc">Complete SolidWorks documentation and tutorial library from Dassault Systèmes.</p>
+            </div>
+            <a href="https://help.solidworks.com/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">ASME Y14.5 — Drawing Standards</p>
+              <p class="resource-item-desc">The ASME standard for dimensioning and tolerancing engineering drawings.</p>
+            </div>
+            <a href="https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">GrabCAD Library</p>
+              <p class="resource-item-desc">Free CAD model library with millions of parts uploaded by the engineering community.</p>
+            </div>
+            <a href="https://grabcad.com/library" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Calculators & Tools ── -->
+      <div class="resource-category" id="calculators">
+        <h2 class="resource-category-title">
+          Calculators &amp; Tools
+          <span>4 resources</span>
+        </h2>
+        <div class="resource-list">
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Engineering Toolbox</p>
+              <p class="resource-item-desc">Hundreds of engineering calculators, formulas, and conversion tables.</p>
+            </div>
+            <a href="https://www.engineeringtoolbox.com/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Wolfram Alpha — Unit Converter &amp; Math</p>
+              <p class="resource-item-desc">Powerful computation engine for unit conversions, equations, and symbolic math.</p>
+            </div>
+            <a href="https://www.wolframalpha.com/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">MechaniCalc — Engineering Calculators</p>
+              <p class="resource-item-desc">Free calculators for beams, columns, pressure vessels, and fastened joints.</p>
+            </div>
+            <a href="https://mechanicalc.com/" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+          <div class="resource-item">
+            <div class="resource-item-left">
+              <p class="resource-item-title">Python for Engineers — NumPy &amp; SciPy Guide</p>
+              <p class="resource-item-desc">Practical guide to using Python for engineering calculations and data analysis.</p>
+            </div>
+            <a href="https://numpy.org/doc/stable/user/quickstart.html" class="resource-item-link" target="_blank">Open ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <p>© 2026 <span>Clayton Hickey</span> — Mechanical Engineer</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Search filter
+    const searchInput = document.getElementById('resource-search');
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.toLowerCase();
+      document.querySelectorAll('.resource-item').forEach(item => {
+        const text = item.textContent.toLowerCase();
+        item.style.display = text.includes(q) ? 'flex' : 'none';
+      });
+    });
+
+    // Sidebar active on scroll
+    const sections = document.querySelectorAll('.resource-category');
+    const sideLinks = document.querySelectorAll('.sidebar-nav a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 120) current = s.id;
+      });
+      sideLinks.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+      });
+    });
+  </script>
+
+</body>
+</html>
